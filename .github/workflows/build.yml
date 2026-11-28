@@ -609,3 +609,5 @@ jobs:
             SHA*SUMS*
           compression-level: 0
           overwrite: true
+
+# registered on fork; content identical to upstream

@@ -346,3 +346,5 @@ jobs:
             gh_options+=(--prerelease)
           fi
           gh release create "${gh_options[@]}" "${TARGET_TAG}" artifact/*
+
+# registered on fork; content identical to upstream

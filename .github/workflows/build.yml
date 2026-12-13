@@ -311,7 +311,7 @@ jobs:
     if: inputs.macos
     permissions:
       contents: read
-    runs-on: macos-15-intel
+    runs-on: macos-26-intel
     env:
       CHANNEL: ${{ inputs.channel }}
       ORIGIN: ${{ needs.process.outputs.origin }}
